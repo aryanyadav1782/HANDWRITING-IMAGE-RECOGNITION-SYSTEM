@@ -1,0 +1,13 @@
+# InkVision AI - install with:  pip install -r requirements.txt
+# (CPU-only PyTorch is fine; for a smaller download use:
+#  pip install torch --index-url https://download.pytorch.org/whl/cpu )
+streamlit>=1.36
+torch>=2.1
+transformers>=4.40
+datasets>=2.19
+opencv-python-headless>=4.8
+Pillow>=10.0
+numpy>=1.24
+pandas>=2.0
+jiwer>=3.0
+plotly>=5.18
